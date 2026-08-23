@@ -22,7 +22,7 @@
      <img src='img/banner.jpg' height="400">
         <h1><i class="fa fa-exclamation-circle"></i> Employee Managemnet System</h1>
         <p>Developed using PHP and MySQL</p>
-        <p><a class="btn btn-primary btn-lg" href="emp/">Employee</a> <a class="btn btn-success btn-lg" href="admin/">Admin</a></p>
+        <p><a class="btn btn-primary btn-lg" href="emp/index.php">Employee</a> <a class="btn btn-success btn-lg" href="admin/index.php">Admin</a></p>
       </div>
     </main>
     <!-- Essential javascripts for application to work-->
